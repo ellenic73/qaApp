@@ -1,0 +1,40 @@
+:root,
+[data-bs-theme=light] {
+    --bs-ft: #bbd8f6; 
+    --bs-ft-rgb: 187, 216, 246;
+
+    --bs-email: #2e7d32;
+    --bs-email-rgb: 46, 125, 40;
+}
+
+[data-bs-theme="dark"] {
+    --bs-ft: #1a1e21; 
+    --bs-ft-rgb: 26, 30, 33;
+
+    --bs-email: #69f0ae;
+    --bs-email-rgb: 105, 240, 174;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.author-email {
+    font-style: italic;
+    color: var(--bs-email);
+}
+
+.question-num {
+    font-weight: bold;
+}
+
+.footer {
+    /*
+    position: fixed;
+    bottom: 0;
+    */
+    width: 100%;
+    background-color: var(--bs-ft);
+}
